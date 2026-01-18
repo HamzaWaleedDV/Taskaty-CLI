@@ -1,4 +1,4 @@
-# Taskaty
+# Taskaty 🗂️
 
 Taskaty is a lightweight, installable **command-line task manager** written in Python. It provides a clean CLI interface for managing personal tasks with persistent local storage, leveraging `argparse` for command parsing and `tabulate` for structured terminal output.
 
@@ -6,7 +6,7 @@ The project is intentionally minimal, focusing on clarity, correctness, and a pr
 
 ---
 
-## Features
+## ✨ Features
 
 * Fully installable Python CLI tool (`taskaty` command)
 * Add tasks with title, description, start date, and optional due date
@@ -19,7 +19,7 @@ The project is intentionally minimal, focusing on clarity, correctness, and a pr
 
 ---
 
-## Installation
+## ⚙️ Installation
 
 ### Option 1: Local installation
 
@@ -37,7 +37,7 @@ pip install -e .
 
 ---
 
-## Usage
+## 🚀 Usage
 
 Once installed, use the `taskaty` command from your terminal.
 
@@ -102,7 +102,7 @@ Removes all stored tasks after confirmation.
 
 ---
 
-## Project Structure
+## 🗃️ Project Structure
 
 ```text
 taskaty/
@@ -119,7 +119,7 @@ taskaty/
 
 ---
 
-## Data Storage
+## 💾 Data Storage
 
 Tasks are stored locally in a plain text file (`tasks.txt`) using a simple comma-separated format. Each task includes:
 
@@ -133,14 +133,14 @@ This approach keeps the project simple, transparent, and dependency-free.
 
 ---
 
-## Dependencies
+## 📦 Dependencies
 
 * Python 3.x
 * `tabulate`
 
 ---
 
-## Design Notes
+## 🧠 Design Notes
 
 * The project follows a clear separation of concerns:
 
@@ -152,14 +152,12 @@ This approach keeps the project simple, transparent, and dependency-free.
 
 ---
 
-## Author
+## 👤 Author
 
 **Hamza Waleed**
 
-**Full-Stack Developer**
-
 ---
 
-## License
+## 📄 License
 
 This project is provided as-is for educational and personal use.
